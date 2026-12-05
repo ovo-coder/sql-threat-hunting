@@ -1,0 +1,26 @@
+# The generated database IS committed — it is small, deterministic, and every
+# address in it is from an RFC 5737 documentation range. That is the only reason
+# publishing it is safe, and it is worth being explicit about rather than
+# relying on a .gitignore rule to accidentally protect us.
+
+# Rebuild artefacts from a non-default seed
+*.db.tmp
+_t*.db
+
+# Query output, if you redirect it
+out/
+*.result.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+*.swp
